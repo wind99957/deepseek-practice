@@ -1,0 +1,167 @@
+[
+ {
+  "bvid": "BV1bksP64ETL",
+  "code": 0,
+  "title": "1433张影像、一整份复杂病历，Qwen4-Max如何辅助医生梳理？",
+  "author": "千问AI平台",
+  "duration_s": 63,
+  "pubdate": "2026-11-16",
+  "view": 249021,
+  "desc": "在这次危重症病例展示中，Qwen4检索检查指标、梳理六天病程、定位并分析目标CT影像，再综合多源信息形成辅助分析与处置建议，供临床医生参考。\n\n看看AI如何帮助医生更高效地整理复杂病例中的证据。\n\n上千问AI平台，首发体验Qwen4-Max！\n👉 Token Plan限时5折，立即体验：https://www.aliyun.com/benefit/scene/ai-discount?utm_content=g_1000416842",
+  "url": "https://www.bilibili.com/video/BV1bksP64ETL"
+ },
+ {
+  "bvid": "BV1jwSDBZEAN",
+  "code": 62002,
+  "title": null,
+  "author": null,
+  "duration_s": null,
+  "pubdate": "",
+  "view": null,
+  "desc": "",
+  "url": "https://www.bilibili.com/video/BV1jwSDBZEAN"
+ },
+ {
+  "bvid": "BV1RymtYYEQJ",
+  "code": 0,
+  "title": "优秀作品｜三等奖【慧安金科】企业风控和合规大脑中台",
+  "author": "AFAC金融智能创新大赛",
+  "duration_s": 855,
+  "pubdate": "2024-11-12",
+  "view": 97,
+  "desc": "AFAC20024金融智能创新大赛官网：https://tianchi.aliyun.com/specials/promotion/afac2024 \n\n大赛公开成果分享合辑：https://github.com/AFAC2024/AFAC2024-Advanced-Fintech-AI-Competition\n\n企业组\n三等奖：慧安金科（北京）科技有限公司\n获得企业组三等奖的慧安金科（北京）科技有限公司在大赛中展示了以企业风控和合规大脑中台为主的人工智能解决方案，解决金融机构多场景的风控合规痛点，并拓展到其他传统企业。",
+  "url": "https://www.bilibili.com/video/BV1RymtYYEQJ"
+ },
+ {
+  "bvid": "BV1oWQEBgEGU",
+  "code": 0,
+  "title": "2026年第十八届上海市大学生计算机应用能力大赛人工智能与大数据应用作品展示——GoalScope球界——足球视频智能分析系统足球",
+  "author": "VicenteH",
+  "duration_s": 543,
+  "pubdate": "2026-04-15",
+  "view": 218,
+  "desc": "GoalScope 足球智能视频分析系统是一套面向足球教练、运动员及观众的 AI 辅助分析平台，旨在将传统人工观看录像的工作方式升级为自动化、可量化的智能分析流程。用户只需上传一段比赛视频，并进行标注。系统即可全自动完成球员追踪、队伍分类、战术板还原、热力图生成及精彩集锦制作，并通过AI大模型进行多轮问答式深度解读。\n\t系统集成了YOLOv8目标检测、OSNet 球员重识别（Re-ID）、DeepLabV3 场地语义分割、卡尔曼滤波追踪、单应矩阵估计（TVCalib 相机参数化优化）等多项计算机视觉技术，并接入 DeepSeek大语言模型构建交互式问答。\n\t作品特色在于：多级降级机制保证鲁棒性、自研传球/射门事件统计模块提升数据精准度，以及前后端分离的纯原生技术栈实现轻量化部署，真正做到\"上传即分析、分析即可问\"的一站式体验。",
+  "url": "https://www.bilibili.com/video/BV1oWQEBgEGU"
+ },
+ {
+  "bvid": "BV1pNG96XEsm",
+  "code": 0,
+  "title": "会思考的质检员 —— 微亿智造工业具身智能质检机器人，懂判断，更懂效率",
+  "author": "微亿智造",
+  "duration_s": 66,
+  "pubdate": "2026-05-28",
+  "view": 153,
+  "desc": "💪攻克人工低效、精度不足、换线成本高诸多行业痛点\n🚗专业适配汽车大型压铸件质检场景\n🧐重大缺陷零漏检，综合漏检率＜0.6%\n🤚致命缺陷即时停检省节拍，疑似瑕疵自动多角度补拍复核\n以智能智造，筑牢品质防线\n你所在的车间，正面临哪些质检困扰？评论区说说吧！",
+  "url": "https://www.bilibili.com/video/BV1pNG96XEsm"
+ },
+ {
+  "bvid": "BV1BHeXzmErY",
+  "code": 0,
+  "title": "【在线课程】面向柔性制造的高自主化工业质检技术（CSIG图像视频通信专委会青年学者沙龙第16期）",
+  "author": "JIG图图",
+  "duration_s": 6229,
+  "pubdate": "2025-08-28",
+  "view": 184,
+  "desc": "关键词：工业缺陷检测，柔性制造，工业质检，高自主化工业质检\n举办时间：2025.7.24\n报告人：周瑜（华中科技大学）\n主持人：赖重远（江汉大学）",
+  "url": "https://www.bilibili.com/video/BV1BHeXzmErY"
+ },
+ {
+  "bvid": "BV1YNaqz4Eq5",
+  "code": 0,
+  "title": "央视现场探访2025世界智能产业博览会：人工智能助力农业生产，打造智慧化无人农场！",
+  "author": "中国电信",
+  "duration_s": 93,
+  "pubdate": "2025-09-06",
+  "view": 419,
+  "desc": "记者聚焦：中国电信“洪安智慧茶园”平台，集成了物联网、人工智能、大数据等多项信息技术，构建“数智底座+感知终端+精准调控+综合服务”四位一体的智慧种植体系，实现了从种植管理到产品溯源与销售的全链条数字化赋能。",
+  "url": "https://www.bilibili.com/video/BV1YNaqz4Eq5"
+ },
+ {
+  "bvid": "BV1Cv4y1D7bi",
+  "code": 0,
+  "title": "【Insight Time】浅谈 AlphaFold 与蛋白质结构预测",
+  "author": "OpenDILab",
+  "duration_s": 2714,
+  "pubdate": "2022-11-02",
+  "view": 2822,
+  "desc": "Insight Time是OpenDILab组织的知识分享直播活动，每次将会用半小时为大家带来最前沿的AI知识，希望大家可以多多关注我们的B站直播间呀！\n本期 Insight Time 我们邀请到了上海人工智能实验室计算生物部门的研究员逸同学，他将围绕 AlphaFold2 为大家讲述生物大分子结构预测的历史与未来。",
+  "url": "https://www.bilibili.com/video/BV1Cv4y1D7bi"
+ },
+ {
+  "bvid": "BV1Je411w7dx",
+  "code": 0,
+  "title": "DeepMind 的 AlphaFold：给人类 200 倍的礼物！🧬 Nature July 2021",
+  "author": "刘未央2035",
+  "duration_s": 408,
+  "pubdate": "2022-12-13",
+  "view": 388,
+  "desc": "📝 论文 \"Highly accurate protein structure prediction with #AlphaFold\" 在这儿:\nhttps://www.deepmind.com/blog/alphafold-reveals-the-structure-of-the-protein-universe\nhttps://www.nature.com/articles/s41586-021-03819-2\nhttps://www.deepmind.com/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology\n\n数据库:\nhttps://www.uniprot.org/\n\nhttps://www.youtube.com/watch?v=G7gdOPEd6mU",
+  "url": "https://www.bilibili.com/video/BV1Je411w7dx"
+ },
+ {
+  "bvid": "BV12Z2DBBEG8",
+  "code": 0,
+  "title": "科技会客厅——无人驾驶的“造梦”者",
+  "author": "中国科学家博物馆",
+  "duration_s": 1643,
+  "pubdate": "2025-12-09",
+  "view": 188,
+  "desc": "当交通拥堵与人为风险成为城市出行痛点，一场从单车智能到车路协同的技术革命正在重塑交通生态。无人驾驶已从实验室走向全球竞争前沿，同时也面临着安全、法律与社会的多重挑战。本期《科技会客厅》以“无人驾驶的‘造梦’者”为主题，邀请清华大学教授吴建平与中汽研汽车科技（上海）有限公司总经理杜志彬展开深度对话。",
+  "url": "https://www.bilibili.com/video/BV12Z2DBBEG8"
+ },
+ {
+  "bvid": "BV133zrBeEZT",
+  "code": 0,
+  "title": "基于世界模型的一段式端到端",
+  "author": "自动驾驶之心",
+  "duration_s": 417,
+  "pubdate": "2026-01-24",
+  "view": 1623,
+  "desc": "基于世界模型的一段式端到端\n端到端自动驾驶（End-to-End Autonomous Driving）作为目前智驾量产的核心算法，可以分为一段式端到端、二段式端到端两个大的技术方向。自UniAD获得CVPR Best Paper以来，正式拉开了国内新一轮的智驾军备竞赛。2024年理想汽车更是宣布E2E+VLM的双系统架构量产！端到端自动驾驶通过传感器数据输入（视觉/Lidar等）直接输出自车规划或控制信息，是目前智能驾驶最具代表性的方向。",
+  "url": "https://www.bilibili.com/video/BV133zrBeEZT"
+ },
+ {
+  "bvid": "BV1s53WznESN",
+  "code": 0,
+  "title": "二次元荣光？B站自研AI动漫模型大揭秘【百大AI应用系列视频播客#2】",
+  "author": "图灵的猫",
+  "duration_s": 3282,
+  "pubdate": "2025-07-02",
+  "view": 536156,
+  "desc": "本期百大AI应用视频播客系列第二期，邀请到了B站内部孵化产品AniSora的技术负责人蒋宇东老师，来和我们一起聊聊他们的动漫视频生成模型、未来的AI产品趋势和一些创业上的经验，顺便帮蒋老师征集一下AniSora的中文名。\n下一期视频大家想看到哪位嘉宾呢？欢迎在评论区告诉我们",
+  "url": "https://www.bilibili.com/video/BV1s53WznESN"
+ },
+ {
+  "bvid": "BV1TnncznEUw",
+  "code": 0,
+  "title": "智能风控AI应用集锦-反洗钱 内控合规 审计",
+  "author": "领雁科技",
+  "duration_s": 61,
+  "pubdate": "2025-09-22",
+  "view": 191,
+  "desc": "当AI Agent遇见金融风控，一场「智能革命」正在发生！领雁科技反洗钱、内控合规、审计系统AI智能应用，助力金融机构降低成本，效率倍增！",
+  "url": "https://www.bilibili.com/video/BV1TnncznEUw"
+ },
+ {
+  "bvid": "BV1Jb4ZeWEwE",
+  "code": 0,
+  "title": "这可能是目前B站唯一讲得完整系统的【无人驾驶技术】教程了，感知实战、视觉定位、路径规划、预测系统带你一次吃透！（自动驾驶/路径规划/强化学习/人工智能）",
+  "author": "迪哥小助手",
+  "duration_s": 88579,
+  "pubdate": "2024-09-13",
+  "view": 1145,
+  "desc": "相关课件代码笔记资料传送门\r\n工粽H：AI技术星球，暗号：222\r\n还有：国内外AI公开课资源、论文合集整理、简历指导、竞赛指导、技术问题解答~\r\n1.上千篇CVPR、ICCV顶会论文\r\n2.动手学习深度学习、花书、西瓜书等AI必读书籍\r\n3.机器学习算法+深度学习神经网络基础教程\r\n4.OpenCV、Pytorch、YOLO等主流框架算法实战教程\r\n需要的小伙伴自取哦！更多精彩学习内容欢迎移步主页~",
+  "url": "https://www.bilibili.com/video/BV1Jb4ZeWEwE"
+ },
+ {
+  "bvid": "BV1m5411X7S8",
+  "code": 0,
+  "title": "AI蛋白质结构预测神器Alphafold专题视频",
+  "author": "中城新药谷",
+  "duration_s": 269,
+  "pubdate": "2022-05-27",
+  "view": 270,
+  "desc": "2021年7月22日，google旗下人工智能企业Deepmind在 Nature 上发表文章，宣布其开发的人工智能程序AlphaFold破译了98.5%的人类蛋白质结构，以及大肠杆菌、果蝇、斑马鱼等模式生物的蛋白结构，在此之前科学家仅完成了17%的人类蛋白质结构解析。未来短期内，alphafold的蛋白质预测数量将增加到1.3亿个，接近人类已知蛋白质总数的一半。与此同时，deepmind还公开了源代码，免费开源数据集，供全世界科研人员使用。",
+  "url": "https://www.bilibili.com/video/BV1m5411X7S8"
+ }
+]
